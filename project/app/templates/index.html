@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Arstan{% endblock %}
+
+
+{% block arstan %}
+{{ super() }}
+<style type="text/css">
+    .important {
+        color: #336699;
+    }
+</style>
+{% endblock %}
+
+
+{% block content %}
+<h1>Alina</h1>
+<p class="important">
+    This is alina
+</p>
+
+{% for user in users %}
+{% if user == "arstan" %}
+<b>{{ user }}</b>
+{% elif user == "kalys" %}
+<i>{{ user }}</i>
+{% else %}
+<span>{{ user }}</span>
+{% endif %}
+{% endfor %}
+
+{% endblock %}

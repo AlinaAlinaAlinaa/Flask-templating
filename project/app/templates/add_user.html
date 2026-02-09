@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block title %}Добавить пользователя{% endblock %}
+
+{% block content %}
+<h1>Добавить пользователя</h1>
+
+<form method="POST" action="/add-user">
+    <label for="name">Имя:</label>
+    <input type="text" id="name" name="name" required>
+    <button type="submit">Добавить</button>
+</form>
+
+{% endblock %}
